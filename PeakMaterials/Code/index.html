@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Peak Health | Onboarding Prototype</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-grid" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <path
+            d="M6 52L28 14l9 18 7-9 12 29H6z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linejoin="round"
+          />
+          <circle cx="28" cy="42" r="4" fill="currentColor" />
+        </svg>
+        <div>
+          <div class="brand-name">Peak</div>
+          <div class="brand-sub">Health</div>
+        </div>
+      </div>
+      <button class="ghost">Join beta</button>
+    </header>
+
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow reveal delay-1">Fuel with certainty</p>
+        <h1 class="reveal delay-2">
+          Personalized hydration and carbohydrate dosing for endurance athletes.
+        </h1>
+        <p class="lead reveal delay-3">
+          Peak blends real-time training context with a repeatable fueling ritual so athletes
+          train smarter, recover better, and race with confidence.
+        </p>
+        <div class="cta-row reveal delay-4">
+          <button class="primary">Start your plan</button>
+          <button class="secondary">See the protocol</button>
+        </div>
+        <div class="ritual-grid reveal delay-5">
+          <div class="ritual-card">
+            <span>Before</span>
+            <p>Dial in electrolytes and carbs with a simple pre-run checklist.</p>
+          </div>
+          <div class="ritual-card">
+            <span>During</span>
+            <p>Stay on schedule with timed gel and sip reminders.</p>
+          </div>
+          <div class="ritual-card">
+            <span>After</span>
+            <p>Recover fast with a tailored carb and protein prescription.</p>
+          </div>
+        </div>
+        <div class="stats reveal delay-6">
+          <div>
+            <strong>200+</strong>
+            <span>beta athletes</span>
+          </div>
+          <div>
+            <strong>3</strong>
+            <span>core products</span>
+          </div>
+          <div>
+            <strong>1</strong>
+            <span>system</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="preview reveal delay-3">
+        <div class="phone">
+          <div class="phone-header">
+            <span class="pill">Register</span>
+            <div class="step-row">
+              <span class="step active" data-step="1"></span>
+              <span class="step" data-step="2"></span>
+              <span class="step" data-step="3"></span>
+              <span class="step" data-step="4"></span>
+              <span class="step" data-step="5"></span>
+              <span class="step" data-step="6"></span>
+            </div>
+          </div>
+          <h2>Sign up with email</h2>
+          <form class="form">
+            <label>
+              <span>Email</span>
+              <input type="email" placeholder="you@domain.com" />
+            </label>
+            <label>
+              <span>Password</span>
+              <input type="password" placeholder="Create a password" />
+            </label>
+            <label class="checkbox">
+              <input type="checkbox" checked />
+              <span>I agree to the terms of service.</span>
+            </label>
+            <button type="button" class="primary full">Next</button>
+          </form>
+          <div class="divider">
+            <span>Connect your data</span>
+          </div>
+          <div class="providers">
+            <button class="provider active">Strava</button>
+            <button class="provider">Garmin</button>
+            <button class="provider">Apple Watch</button>
+            <button class="provider">Coros</button>
+            <button class="provider">Whoop</button>
+          </div>
+        </div>
+        <div class="mini-grid">
+          <div class="mini-card">
+            <span class="mini-label">Height</span>
+            <div class="mini-value">70 in</div>
+          </div>
+          <div class="mini-card">
+            <span class="mini-label">Weight</span>
+            <div class="mini-value">155 lb</div>
+          </div>
+          <div class="mini-card">
+            <span class="mini-label">Profile</span>
+            <div class="mini-value">Upload photo</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <strong>Peak Health</strong>
+        <span>Endurance fueling system</span>
+      </div>
+      <button class="ghost">Request access</button>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
